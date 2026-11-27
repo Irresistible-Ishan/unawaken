@@ -1,0 +1,17 @@
+Mathematics ->
+Known :
+Matrix multiply, transpose, rank	Linear Algebra	Every layer is XW; attention is QKᵀ; LoRA is low-rank factorization
+Dot product = similarity	Linear Algebra / vectors	Attention scores measure how much token i "looks at" token j
+Eigenvalues, SVD	Linear Algebra	Why low-rank adaptation works; how embeddings compress
+Chain rule, partial derivatives	Calculus I / II	Backpropagation is the chain rule applied a hundred times
+Jacobian	Multivariable Calculus	How a vector output changes with a vector input
+Conditional probability, Bayes	Probability & Statistics	P(next token | context)
+Expectation, variance	Probability & Statistics	Loss is an expectation over data; initialization keeps variance stable
+Maximum likelihood (MLE)	Statistics	The entire training objective
+
+Unknown : 
+Entropy, KL divergence	Information Theory	Cross-entropy loss; why distillation transfers knowledge
+Gradient descent, convexity	Numerical Methods	The optimizer
+Floating point, conditioning	Numerical Methods	Why bf16, why log-sum-exp, why loss turns to NaN
+
+
